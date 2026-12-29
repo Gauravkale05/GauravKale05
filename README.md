@@ -1,102 +1,76 @@
 <div align="center">
 
-<!-- Dynamic header -->
-<img width="100%" src="https://raw.githubusercontent.com/Gauravkale05/Gauravkale05/main/header-banner.svg" alt="header"/>
+<img width="100%" src="https://raw.githubusercontent.com/Gauravkale05/Gauravkale05/main/banner-v2.svg" alt="Gaurav Kale: open to work and freelance projects"/>
 
-<!-- Typing animation -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=1D9E75&center=true&vCenter=true&width=500&lines=Data+Analyst+%7C+BI+Developer;Python+%7C+SQL+%7C+Power+BI;Building+data-driven+solutions;Open+to+opportunities!)](https://git.io/typing-svg)
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gaurav-kale05)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gauravkale05)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gauravkale0019@gmail.com)
-[![Location](https://img.shields.io/badge/Nashik,%20India-FF6B35?style=for-the-badge&logo=googlemaps&logoColor=white)](https://maps.google.com/?q=Nashik,Maharashtra)
-
-<!-- Live profile view counter -->
-![Profile Views](https://komarev.com/ghpvc/?username=Gauravkale05&color=1D9E75&style=flat-square&label=Profile+Views)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gaurav-kale05/)
+[![Email](https://img.shields.io/badge/Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gauravkale0019@gmail.com)
+![Location](https://img.shields.io/badge/Nashik,%20India-FF6B35?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Profile views](https://komarev.com/ghpvc/?username=Gauravkale05&color=1D9E75&style=for-the-badge&label=VIEWS)
 
 </div>
 
----
+## 👋 whoami
 
-## 👋 About Me
+```sql
+SELECT 'Final-year B.Tech, AI & Data Science'  AS studying,
+       'K.K. Wagh Institute, Nashik'           AS college,
+       'June 2027'                             AS graduating,
+       'Data Analyst, BI, Software roles'      AS looking_for,
+       'Yes'                                   AS taking_freelance;
+```
 
-I'm a **third-year B.Tech student** in **Artificial Intelligence & Data Science** at K.K. Wagh Institute of Engineering, Nashik. I turn raw, messy data into clear business insights — through dashboards, analysis pipelines, and machine learning models.
+I turn messy data into clear decisions, and I build Android and web apps too.
 
-- 🔭 Currently working on data analytics and BI projects
-- 🌱 Exploring GPU-accelerated AI and advanced ML workflows
-- 💡 Passionate about building dashboards that tell a story
-- 📫 Reach me at **gauravkale0019@gmail.com**
-- ⚡ Fun fact: I once reduced manual reporting time by **60%** with a single Power BI dashboard
+## 🤝 Work With Me
 
----
+| Service | What you get |
+|---|---|
+| 📊 **Dashboards** | Interactive Power BI reports with DAX and slicers |
+| 🧹 **Data analysis** | Cleaning, SQL queries and Python insights from your raw files |
+| 📱 **Android apps** | Kotlin or Java apps, including Firebase and on-device ML |
+| 🌐 **Websites** | Responsive pages for desktop and mobile |
 
-## 🛠️ Tech Stack
+**Have a project or an opening?** [Email me](mailto:gauravkale0019@gmail.com) with a short note on what you need.
 
-**Languages & Querying**
+## 🚀 Featured Projects
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+| Project | Highlights | Stack |
+|---|---|---|
+| [**AirPurifier Market Research**](https://github.com/Gauravkale05/AirPurifier-Market-Research) | 650K+ records, 4 datasets, market opportunity scoring | Python, SQL, Power BI |
+| [**Vendor Sales Analysis**](https://github.com/Gauravkale05/Vendor-Sales-Analysis-) | Vendor sales dashboard | Python, Pandas, Power BI |
+| **Pizza Sales Analysis** | Joins, CTEs, window functions, interactive slicers | SQL, Power BI, DAX |
+| **DivyaDristi** *(team, private)* | Offline app; I built the Android app, voice input, TTS and accessible UI | Kotlin, TFLite, YOLOv8 |
+| **SecureFileShare** *(solo)* | Encrypted file sharing | Java, Firebase, AES/DES |
 
-**BI & Visualization**
+## 🛠️ Toolbox
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=flat-square&logo=python&logoColor=white)
+**Data & BI**<br/>
+![](https://skillicons.dev/icons?i=py,mysql,sklearn,pytorch,opencv)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
-**ML & Data**
+**Development & Cloud**<br/>
+![](https://skillicons.dev/icons?i=java,kotlin,cpp,androidstudio,flask,firebase,aws,docker,git,github,vscode)
 
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+## 🏅 Certifications
 
-**Cloud & Tools**
+- AWS Cloud Quest: Cloud Practitioner (2026)
+- Tata GenAI Powered Data Analytics Job Simulation, Forage (2024)
+- Career Essentials in Data Analysis, Microsoft and LinkedIn (2024)
+- HackerRank SQL, Basic and Intermediate (2024)
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Gaurav's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Gauravkale05&show_icons=true&theme=default&hide_border=true&title_color=0F6E56&icon_color=1D9E75&text_color=333333&bg_color=ffffff)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Gauravkale05&layout=compact&theme=default&hide_border=true&title_color=0F6E56&text_color=333333&bg_color=ffffff)
-
-<!-- Total contributions, current streak, longest streak -->
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Gauravkale05&theme=default&hide_border=true&background=FFFFFF&ring=1D9E75&fire=1D9E75&currStreakLabel=0F6E56)
-
-</div>
-
----
-
-## 🐍 Contribution Snake
+## 📈 GitHub Activity
 
 <div align="center">
+
+![Stats](https://github-readme-stats.vercel.app/api?username=Gauravkale05&show_icons=true&hide_border=true&title_color=1D9E75&icon_color=1D9E75&theme=transparent)
+![Streak](https://streak-stats.demolab.com/?user=Gauravkale05&hide_border=true&background=00000000&ring=1D9E75&fire=1D9E75&currStreakLabel=1D9E75)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gauravkale05/Gauravkale05/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gauravkale05/Gauravkale05/output/github-contribution-grid-snake.svg" />
-  <img alt="contribution snake animation" src="https://raw.githubusercontent.com/Gauravkale05/Gauravkale05/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gauravkale05/Gauravkale05/output/github-contribution-grid-snake-dark.svg"/>
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/Gauravkale05/Gauravkale05/output/github-contribution-grid-snake.svg"/>
 </picture>
-
-</div>
-
----
-
-<div align="center">
-
-*"Data is not just numbers — it's the story waiting to be told."*
 
 <img width="100%" src="https://raw.githubusercontent.com/Gauravkale05/Gauravkale05/main/footer-banner.svg" alt="footer"/>
 
