@@ -79,7 +79,7 @@ I'm a **final-year B.Tech student** in **Artificial Intelligence & Data Science*
 
 <div align="center">
 
-![Contributions over the last 26 weeks](activity.svg)
+![Contributions over the last 26 weeks](.github/workflows/activity.svg)
 
 </div>
 
